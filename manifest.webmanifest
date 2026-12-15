@@ -1,0 +1,17 @@
+{
+  "name": "수업 플래너",
+  "short_name": "수업플래너",
+  "description": "모든 과목 수업 진도·수행평가·세특 기록 플래너",
+  "lang": "ko",
+  "start_url": "./index.html#cal",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#2ea86b",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
